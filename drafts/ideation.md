@@ -18,9 +18,9 @@ Tips for engagement:
 - [x] Navigation in CMP: To Infinity and Beyond! (12/07/2026)
 - [x] Koin is back, b*tches! (11/08/2026)
 - [x] Rekindling the spark: moving Raccoon to Metro (10/09/2026)
+- [x] Keep your code Spotless and Detekt code smells with static analysis (08/12/2026)
 - [ ] The Markdown rendering challenge: from plain text to rich content
 - [ ] Mastodon glitch-soc, a richer format for your posts
-- [ ] Keep your code spotless with lint tools
 - [ ] Multiplatform mocks with Mokkery
 - [ ] Inline images in your posts: bring WordPress blog posts into the timeline
 - [ ] Run UI test on multiple platforms with CMP

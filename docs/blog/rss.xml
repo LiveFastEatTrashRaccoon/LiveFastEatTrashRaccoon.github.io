@@ -5,13 +5,20 @@
 		<link>https://livefasteattrashraccoon.github.io/blog</link>
 		<description>In the Procyon Project&apos;s blog we share updates about our Kotlin Multiplatform apps, development challenges, and thoughts on the Fediverse.</description>
 		<language>en</language>
-		<lastBuildDate>Sun, 22 Nov 2026 21:50:00 +0100</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 17:40:00 +0100</lastBuildDate>
 		<atom:link href="https://livefasteattrashraccoon.github.io/blog/rss.xml" ref="self" type="application/rss+xml"/>
 		<image>
 			<url>https://livefasteattrashraccoon.github.io/assets/logo.png</url>
 			<title>Procyon Project blog</title>
 			<link>https://livefasteattrashraccoon.github.io/blog</link>
 		</image>
+		<item>
+			<title>Keep your code Spotless and Detekt code smells with static analysis</title>
+			<link>https://livefasteattrashraccoon.github.io/blog/2026/12/08/keep-your-code-spotless-and-detekt-code-smells-with-static-analysis</link>
+			<guid isPermalink="true">https://livefasteattrashraccoon.github.io/blog/2026/12/08/keep-your-code-spotless-and-detekt-code-smells-with-static-analysis</guid>
+			<description>When maintaining a small open-source app with a limited user base and crash reporting disabled by default, catching bugs before they reach production is crucial. Across Raccoon&apos;s 50+ Kotlin Multiplatform modules, relying on memory and manual review alone simply does not scale, especially as time passes and contributions multiply. In this article we explore Raccoon&apos;s layered static analysis setup: strict compiler flags, Spotless with Ktlint rules for automated formatting, and Detekt with baselines for incremental code cleanup, all wired into Gradle convention plugins and fail-fast CI checks.</description>
+			<pubDate>Tue, 08 Dec 2026 17:40:00 +0100</pubDate>
+		</item>
 		<item>
 			<title>The importance of reproducible builds in FOSS</title>
 			<link>https://livefasteattrashraccoon.github.io/blog/2026/11/22/the-importance-of-reproducible-builds-in-foss</link>
