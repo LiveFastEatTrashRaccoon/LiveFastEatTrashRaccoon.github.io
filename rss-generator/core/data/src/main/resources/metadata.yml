@@ -1,4 +1,15 @@
 metadata:
+  - title: "Keep your code Spotless and Detekt code smells with static analysis"
+    date: '2026-12-08 17:40:00 +0100'
+    lastSegment: '2026/12/08/keep-your-code-spotless-and-detekt-code-smells-with-static-analysis'
+    summary: >
+      When maintaining a small open-source app with a limited user base and crash reporting
+      disabled by default, catching bugs before they reach production is crucial. Across Raccoon's
+      50+ Kotlin Multiplatform modules, relying on memory and manual review alone simply does not
+      scale, especially as time passes and contributions multiply. In this article we explore
+      Raccoon's layered static analysis setup: strict compiler flags, Spotless with Ktlint rules
+      for automated formatting, and Detekt with baselines for incremental code cleanup, all wired
+      into Gradle convention plugins and fail-fast CI checks.
   - title: "The importance of reproducible builds in FOSS"
     date: '2026-11-22 21:50:00 +0100'
     lastSegment: '2026/11/22/the-importance-of-reproducible-builds-in-foss'
