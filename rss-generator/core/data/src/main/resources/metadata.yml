@@ -1,4 +1,16 @@
 metadata:
+  - title: "When Abstractions Outlive Their Purpose: Unifying Resources and L10n in CMP"
+    date: '2026-12-13 10:00:00 +0100'
+    lastSegment: '2026/12/13/when-abstractions-outlive-their-purpose-unifying-resources-and-l10n-in-cmp'
+    summary: >
+      When Raccoon for Lemmy started in 2023, Compose Multiplatform lacked built-in multiplatform
+      resources, so third-party tools like moko-resources and Lyricist (with custom wrapper
+      interfaces) were a necessity. Even after Compose Multiplatform 1.6.10 introduced native
+      resources, thousands of lines of mechanical glue code, CompositionLocals, and mock fixtures
+      survived out of inertia across both Raccoon apps. In this post we will walk through merging
+      :core:l10n into :core:resources behind a single public resource class, tackling subtle gotchas 
+      (such as in-place runtime language switching), and deleting over 4300 net lines of 
+      boilerplate across two sibling codebases.
   - title: "Keep your code Spotless and Detekt code smells with static analysis"
     date: '2026-12-08 17:40:00 +0100'
     lastSegment: '2026/12/08/keep-your-code-spotless-and-detekt-code-smells-with-static-analysis'
