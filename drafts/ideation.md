@@ -7,18 +7,19 @@ Tips for engagement:
 
 ## Technical deep-dives ("kmp", "compose", "libs")
 
-- [x] Why Kotlin Multiplatform for Fediverse apps? (10/06/25)
-- [x] Koin vs Kodein for Multiplatform dependency injection (27/06/25)
-- [x] Hold my state: why shared ViewModels are a life-changer (04/07/25)
-- [x] Better documentation with Zensical (11/05/26)
-- [x] Dealing with KMP's shifting sands (17/05/26)
-- [x] From mobile app to desktop app: our journey (28/05/26)
-- [x] Multi-module architecture and shared build logic (06/06/26)
-- [x] One Preview to Rule Them All: Unified Compose Previews in Common Code (24/06/26)
+- [x] Why Kotlin Multiplatform for Fediverse apps? (10/06/2025)
+- [x] Koin vs Kodein for Multiplatform dependency injection (27/06/2025)
+- [x] Hold my state: why shared ViewModels are a life-changer (04/07/2025)
+- [x] Better documentation with Zensical (11/05/2026)
+- [x] Dealing with KMP's shifting sands (17/05/2026)
+- [x] From mobile app to desktop app: our journey (28/05/2026)
+- [x] Multi-module architecture and shared build logic (06/06/2026)
+- [x] One Preview to Rule Them All: Unified Compose Previews in Common Code (24/06/2026)
 - [x] Navigation in CMP: To Infinity and Beyond! (12/07/2026)
 - [x] Koin is back, b*tches! (11/08/2026)
 - [x] Rekindling the spark: moving Raccoon to Metro (10/09/2026)
 - [x] Keep your code Spotless and Detekt code smells with static analysis (08/12/2026)
+- [x] When Abstractions Outlive Their Purpose: Unifying Resources and L10n in CMP (12/12/2026)
 - [ ] The Markdown rendering challenge: from plain text to rich content
 - [ ] Mastodon glitch-soc, a richer format for your posts
 - [ ] Multiplatform mocks with Mokkery
@@ -27,9 +28,9 @@ Tips for engagement:
 
 ## Project history & community ("community")
 
-- [x] What happened to Raccoon for Lemmy? (17/06/25)
-- [x] Playful themes: what's in a name? (01/07/25)
-- [x] Why I decided to migrate away from the Ktorfit library (09/07/25)
+- [x] What happened to Raccoon for Lemmy? (17/06/2025)
+- [x] Playful themes: what's in a name? (01/07/2025)
+- [x] Why I decided to migrate away from the Ktorfit library (09/07/2025)
 - [ ] Community feedback integration: case studies and lessons learned
 - [ ] Designing for decentralization: UX patterns for federated apps
 - [ ] Moderation tools: empowering users in decentralized networks
@@ -37,10 +38,10 @@ Tips for engagement:
 
 ## Fediverse ("fediverse")
 
-- [x] What makes Friendica shine in the Fediverse ecosystem (13/06/25)
-- [x] Bringing Push Notifications to Raccoon (20/05/26)
-- [x] Rendering ActivityPub groups (Part 1) (29/06/26)
-- [x] Rendering ActivityPub groups (Part 2) (04/07/26)
+- [x] What makes Friendica shine in the Fediverse ecosystem (13/06/2025)
+- [x] Bringing Push Notifications to Raccoon (20/05/2026)
+- [x] Rendering ActivityPub groups (Part 1) (29/06/2026)
+- [x] Rendering ActivityPub groups (Part 2) (04/07/2026)
 - [ ] ActivityPub dive-in: master the backbone of the Fediverse
 - [ ] Mastodon vs Lemmy: UI/UX considerations
 - [ ] Federation quirks and how apps handle them
