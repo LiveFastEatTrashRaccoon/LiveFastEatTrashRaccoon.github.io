@@ -117,7 +117,7 @@ specific workarounds Raccoon uses to make the conversation flow feel natural wit
 server instance at the same time.
 
 [^1]: Support for this kind of entity has been introduced in February 2020 in
-[#12071](https://github.com/mastodon/mastodon/pull/12071){ target = _blank }.
+[#12071](https://github.com/mastodon/mastodon/pull/12071){ target=_blank }.
 
 [^2]: It was a !-mention initially, but it was changed later to increase compatibility (!-mentions
 are only supported by Friendica) and visibility (with !-mentions, only accounts following the group

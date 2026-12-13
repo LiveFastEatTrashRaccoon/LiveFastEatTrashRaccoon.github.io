@@ -33,9 +33,9 @@ Raccoon for Lemmy makes this powerful platform accessible with:
 
 ## Download
 
-- [Google Play Store](https://play.google.com/store/apps/details?id=com.livefast.eattrash.raccoonforlemmy.android){ target = _blank }
-- [F-Droid](https://f-droid.org/packages/com.livefast.eattrash.raccoonforlemmy.android){ target = _blank }
-- [GitHub Releases](https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy/releases){ target = _blank }
+- [Google Play Store](https://play.google.com/store/apps/details?id=com.livefast.eattrash.raccoonforlemmy.android){ target=_blank }
+- [F-Droid](https://f-droid.org/packages/com.livefast.eattrash.raccoonforlemmy.android){ target=_blank }
+- [GitHub Releases](https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy/releases){ target=_blank }
 
 ## Key Features
 
@@ -51,18 +51,19 @@ Raccoon for Lemmy makes this powerful platform accessible with:
 
 Help make Raccoon for Lemmy even better:
 
-- [Source Code](https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy){ target = _blank }
-- [Issue Tracker](https://github.com/LiveFastEatTrashRaccoon/LiveFastEatTrashRaccoon.github.io/issues){ target = _blank }
-- [Contributing Guidelines](https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy/blob/master/CONTRIBUTING.md){ target = _blank }
+- [Source Code](https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy){ target=_blank }
+- [Issue Tracker](https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy/issues){ target=_blank }
+- [Contributing Guidelines](https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy/blob/master/CONTRIBUTING.md){ target=_blank }
+- [Translations (Weblate)](https://hosted.weblate.org/engage/raccoonforlemmy){ target=_blank }
 
 ## Community
 
 Need help? Have suggestions? Join our community:
 
-- [Lemmy Community](https://lemmy.world/c/raccoonforlemmyapp){ target = _blank }
-- [Developer Chat](https://matrix.to/#/#raccoonforlemmyapp:matrix.org){ target = _blank }
+- [Lemmy Community](https://lemmy.world/c/raccoonforlemmyapp){ target=_blank }
+- [Developer Chat](https://matrix.to/#/#raccoonforlemmyapp:matrix.org){ target=_blank }
 
 ## Further reading
 
-- [Website](https://livefasteattrashraccoon.github.io/RaccoonForLemmy){ target = _blank }
-- [User Manual](https://livefasteattrashraccoon.github.io/RaccoonForLemmy/user_manual){ target = _blank }
+- [Website](https://livefasteattrashraccoon.github.io/RaccoonForLemmy){ target=_blank }
+- [User Manual](https://livefasteattrashraccoon.github.io/RaccoonForLemmy/user_manual){ target=_blank }

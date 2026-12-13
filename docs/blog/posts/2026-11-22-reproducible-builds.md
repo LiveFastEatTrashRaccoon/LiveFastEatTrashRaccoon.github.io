@@ -63,7 +63,7 @@ First of all, 2026 has been quite a year for Raccoon. The recommended Gradle ver
 projects transitioned from 8.x to 9.x, and the Android Gradle Plugin 9.x series brought a major
 overhaul of the project structure. Modules were renamed and added, Gradle convention plugins were
 rewritten, build scripts were refactored, and build configuration was updated (see
-[here](2026-05-17-dealing-with-kmp-shifting-sands.md){ target = _blank } for more).
+[here](2026-05-17-dealing-with-kmp-shifting-sands.md){ target=_blank } for more).
 
 As a result, the build instructions for the project changed and the F-Droid pipeline, which
 neither I nor the app store maintainers were paying close attention to, inevitably fell behind.
@@ -165,7 +165,7 @@ align those flags for what F-Droid needs.
 Maintaining compatibility across multiple app stores requires ongoing effort. This extends beyond
 build configuration; in the past, library architectural choices have triggered similar headaches,
 such as the
-[F-Droid catastrophe](2025-06-27-koin-vs-kodein-for-kmp-di.md#the-f-droid-catastrophe){ target = _blank }
+[F-Droid catastrophe](2025-06-27-koin-vs-kodein-for-kmp-di.md#the-f-droid-catastrophe){ target=_blank }
 we discussed last year.
 
 For my future self, I will remember to treat reproducibility as an integral part of "project
@@ -177,7 +177,7 @@ hygiene", ensuring F-Droid users receive timely updates.
     F-Droid performs and how to test them locally before discovering build breakages?
     
     Let me know by commenting on the post linked to this article on
-    [Procyon Project News](https://poliverso.org/profile/procyonprojectnews){ target = _blank }
+    [Procyon Project News](https://poliverso.org/profile/procyonprojectnews){ target=_blank }
     from your favorite Fediverse instance.
 
 *[FOSS]: Free and Open Source Software
