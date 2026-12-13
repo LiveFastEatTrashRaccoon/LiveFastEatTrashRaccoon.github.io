@@ -1,21 +1,26 @@
 ---
 title: Raccoon for Friendica
+description: An open-source Kotlin Multiplatform client for Friendica, Mastodon, and Glitch-Soc on Android and Linux Desktop.
 ---
 
 # Raccoon for Friendica
 
-Your gateway to the Friendica social network — connecting people without corporate control.
+Your gateway to Friendica, Mastodon, and Glitch-Soc — connecting people across the Fediverse on Android and Linux Desktop without corporate control.
 
 <div align="center">
     <img src="https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/raw/b679628388ebad9299a06491334c27026d66b86c/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" alt="Raccoon for Friendica logo" />
 </div>
 
-## Features
+## Key Features
 
-- **Full Friendica experience**: Access all main Friendica features from your mobile device
-- **Material Design**: Clean, modern interface following design guidelines
-- **Multi-Account support**: Switch between different instances seamlessly
-- **Kotlin Multiplatform**: Built with modern Android development practices
+- **Full Friendica & Mastodon experience**: Access all main Friendica, Mastodon, and Glitch-Soc
+  features, including long-form posts, ActivityPub groups, and RSS feeds;
+- **Adaptive & Cross-Platform**: Clean Material Design interface adapted for phones, tablets,
+  foldables, and Linux Desktop (`.deb` releases);
+- **Multi-Account & Tour Mode**: Switch between different instances seamlessly or explore public
+  timelines without an account;
+- **Kotlin Multiplatform**: Built with modern Compose Multiplatform practices, privacy-first and
+  open source,
 
 ## The Friendica advantage
 
@@ -29,9 +34,9 @@ rights:
 
 ## Download
 
-- [Google Play Store](https://play.google.com/store/apps/details?id=com.livefast.eattrash.raccoonforfriendica){ target = _blank }
-- [F-Droid](https://f-droid.org/packages/com.livefast.eattrash.raccoonforfriendica){ target = _blank }
-- [GitHub Releases](https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/releases){ target = _blank }
+- [Google Play Store](https://play.google.com/store/apps/details?id=com.livefast.eattrash.raccoonforfriendica){ target=_blank }
+- [F-Droid](https://f-droid.org/packages/com.livefast.eattrash.raccoonforfriendica){ target=_blank }
+- [GitHub Releases](https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/releases){ target=_blank }
 
 ## What makes Raccoon special?
 
@@ -76,18 +81,19 @@ rights:
 
 Help make Raccoon for Friendica even better:
 
-- [Source Code](https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica){ target = _blank }
-- [Issue Tracker](https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/issues){ target = _blank }
-- [Contributing Guidelines](https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/blob/master/CONTRIBUTING.md){ target = _blank }
+- [Source Code](https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica){ target=_blank }
+- [Issue Tracker](https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/issues){ target=_blank }
+- [Contributing Guidelines](https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/blob/master/CONTRIBUTING.md){ target=_blank }
+- [Translations (Weblate)](https://hosted.weblate.org/engage/raccoonforfriendica){ target=_blank }
 
 ## Community
 
 Need help? Have suggestions? Join our community:
 
-- [Friendica Group](https://poliverso.org/profile/raccoonforfriendicaapp){ target = _blank }
-- [Developer Chat](https://matrix.to/#/#raccoonforfriendicaapp:matrix.org){ target = _blank }
+- [Friendica Group](https://poliverso.org/profile/raccoonforfriendicaapp){ target=_blank }
+- [Developer Chat](https://matrix.to/#/#raccoonforfriendicaapp:matrix.org){ target=_blank }
 
 ## Further reading
 
-- [Website](https://livefasteattrashraccoon.github.io/RaccoonForFriendica){ target = _blank }
-- [User Manual](https://livefasteattrashraccoon.github.io/RaccoonForFriendica/manual/en){ target = _blank }
+- [Website](https://livefasteattrashraccoon.github.io/RaccoonForFriendica){ target=_blank }
+- [User Manual](https://livefasteattrashraccoon.github.io/RaccoonForFriendica/manual/en){ target=_blank }

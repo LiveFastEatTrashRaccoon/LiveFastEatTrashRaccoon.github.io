@@ -1,5 +1,6 @@
 ---
 title: About
+description: Learn about the Procyon Project, the philosophy behind the Raccoon Fediverse apps, and how to get involved.
 ---
 
 # About the Procyon Project
@@ -15,8 +16,8 @@ decentralized social networks without sacrificing privacy or digital rights.
 
 ## What's in a name?
 
-_Procyon lotor_ is the Latin word for "raccoon" and aren't those animals are adorable, are
-they? Such cute and intelligent mammals definitely deserve more recognition!
+_Procyon lotor_ is the Latin word for "raccoon" and aren't those animals adorable? Such cute and
+intelligent mammals definitely deserve more recognition!
 
 The original Lemmy app was called Raccoon, following a tradition according to which Lemmy clients
 were named after small mammals (Lemmur, Jerboa, Fennec, etc.). The idea was so nice that it became
@@ -31,7 +32,7 @@ L.F.E.T.).
 
 ## The developer
 
-Hi! Nice to meet you I'm an Android developer passionate about Kotlin Multiplatform and open source 
+Hi! Nice to meet you, I'm an Android developer passionate about Kotlin Multiplatform and open source 
 software. I believe in the power of free communication and decentralized networks to create a more 
 open and equitable internet.
 
@@ -48,10 +49,10 @@ The Procyon Project is community-driven. Here's how you can help:
 
 ## Contact
 
-- GitHub: [@AkesiSeli](https://github.com/AkesiSeli){ target = _blank }
-- Mastodon: [@janTeko@androiddev.social](https://androiddev.social/@janTeko){ target = _blank }
-- Friendica: [@dieguitux8623@poliverso.org](https://poliverso.org/profile/dieguitux8623){ target = _blank }
-- Email: [livefast.eattrash.raccoon at gmail.com](mailto://livefast.eattrash.raccoon@gmail.com)
+- GitHub: [@AkesiSeli](https://github.com/AkesiSeli){ target=_blank }
+- Mastodon: [@janTeko@androiddev.social](https://androiddev.social/@janTeko){ target=_blank }
+- Friendica: [@dieguitux8623@poliverso.org](https://poliverso.org/profile/dieguitux8623){ target=_blank }
+- Email: [livefast.eattrash.raccoon at gmail.com](mailto:livefast.eattrash.raccoon@gmail.com)
 
 !!! tip
     Thank you for supporting open source software and the decentralized web!

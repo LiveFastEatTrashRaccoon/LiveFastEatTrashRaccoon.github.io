@@ -18,9 +18,10 @@ screen resolutions, we can categorize available space into three opinionated buc
 **Medium**, and **Expanded**.
 
 According to the
-[official documentation](https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes){ target = _blank }, window size classes provide a bridge between designer-friendly breakpoints and
-developer-centric implementation. They allow us to focus on how the UI should transition between
-different states rather than worrying about specific pixel counts.
+[official documentation](https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes){ target=_blank },
+window size classes provide a bridge between designer-friendly breakpoints and developer-centric 
+implementation. They allow us to focus on how the UI should transition between different states 
+rather than worrying about specific pixel counts.
 
 This is especially critical in a project like Raccoon, which targets multiple platforms (Android,
 iOS, and desktop) where available screen real estate can change in a heartbeat.
@@ -111,7 +112,8 @@ collapsible drawer approach that maintains usability without clutter.
 ## Leveraging Canonical Layouts
 
 A cornerstone of Material Design 3 is the use of
-[Canonical Layouts](https://developer.android.com/develop/ui/compose/layouts/adaptive/canonical-layouts){ target = _blank }. These are battle-tested patterns—like **List-Detail**, 
+[Canonical Layouts](https://developer.android.com/develop/ui/compose/layouts/adaptive/canonical-layouts){ target=_blank }. 
+These are battle-tested patterns—like **List-Detail**, 
 **Supporting Pane**, and **Feed**—that provide a rock-solid foundation for adaptive applications.
 
 In practice, this means reaching for specialized components like `ListDetailPaneScaffold` or
@@ -121,7 +123,8 @@ stack depending on available width—complete with beautiful, built-in animated 
 
 Adopting this approach often implies maintaining two distinct navigation graphs: one optimized for
 compact/medium screens and another for expanded layouts. A real-world example of this in Raccoon is
-the [TimelineWithEntryDetailScreen](https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/blob/8498d5f4cfa99f3c584c8109e760e061d75c8f07/shared/src/commonMain/kotlin/com/livefast/eattrash/raccoonforfriendica/adaptive/TimelineWithEntryDetailScreen.kt#L4){ target = _blank }, which dynamically reconfigures its internal structure on the fly.
+the [TimelineWithEntryDetailScreen](https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/blob/8498d5f4cfa99f3c584c8109e760e061d75c8f07/shared/src/commonMain/kotlin/com/livefast/eattrash/raccoonforfriendica/adaptive/TimelineWithEntryDetailScreen.kt#L4){ target=_blank }, 
+which dynamically reconfigures its internal structure on the fly.
 
 <figure markdown="span">
     ![screenshot of list-detail pane scaffold](../../assets/images/timeline_and_detail.png)
@@ -138,7 +141,7 @@ simply "snapped" into place once the desktop window bounds were mapped to the co
 
 While the current approach of maintaining separate navigation graphs works well, the future of
 adaptive navigation in Compose looks even more promising. The upcoming
-[Navigation 3](https://developer.android.com/guide/navigation/navigation-3){ target = _blank }
+[Navigation 3](https://developer.android.com/guide/navigation/navigation-3){ target=_blank }
 library introduces the concept of **Scenes** and **Scene Strategies**.
 
 These allow developers to define how a destination should be displayed (e.g., as a full-screen pane,

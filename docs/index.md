@@ -1,5 +1,6 @@
 ---
 title: Mission
+description: Procyon Project builds open-source Kotlin Multiplatform apps for the Fediverse — Raccoon for Lemmy and Raccoon for Friendica (also compatible with Mastodon & Glitch-Soc).
 ---
 
 # Building the Future of Social Communication
@@ -15,14 +16,15 @@ it in discussion or social networking.
 
 ### Raccoon for Lemmy 🦝
 
-A modern, feature-rich client for Lemmy — the federated link aggregator and discussion platform.
+A modern, feature-rich client for **Lemmy** (the federated link aggregator and discussion platform)
+built for fast reading, swipe navigation, and community moderation.
 
 [Learn More](raccoon-lemmy.md){ .md-button .md-button--primary style="width: 100%; text-align: center;" }
 
 ### Raccoon for Friendica 🦝
 
-Connect with friends and communities on Friendica, the distributed social network that puts you in
-control, but you can also use it with Mastodon and other compatible platforms.
+A cross-platform client for **Friendica, Mastodon, and Glitch-Soc** (on Android and Linux Desktop)
+supporting long-form posts, ActivityPub groups, RSS feeds, and distraction-free browsing.
 
 [Learn More](raccoon-friendica.md){ .md-button .md-button--primary style="width: 100%; text-align: center;" }
 
@@ -35,4 +37,4 @@ control, but you can also use it with Mastodon and other compatible platforms.
 
 !!! tip title "Join us"
     Join the movement towards an open and decentralized Internet.
-    Visit [our profile](https://github.com/LiveFastEatTrashRaccoon){ target = _blank }, download the apps and be part of the change!
+    Visit [our profile](https://github.com/LiveFastEatTrashRaccoon){ target=_blank }, download the apps and be part of the change!

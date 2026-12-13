@@ -2,5 +2,28 @@
 
 {% block extrahead %}
 {{ super() }}
+{% if page and (page.is_homepage or page.canonical_url == config.site_url) %}
+{% set og_title = config.site_name %}
+{% elif page and page.meta and page.meta.title %}
+{% set og_title = page.meta.title %}
+{% elif page and page.title %}
+{% set og_title = page.title %}
+{% else %}
+{% set og_title = config.site_name %}
+{% endif %}
+{% set og_description = page.meta.description if (page and page.meta and page.meta.description) else config.site_description %}
+{% set og_url = page.canonical_url if (page and page.canonical_url) else config.site_url %}
+{% set og_image = config.site_url ~ "assets/logo.png" %}
 <link rel="alternate" type="application/rss+xml" title="Blog RSS feed" href="https://livefasteattrashraccoon.github.io/blog/rss.xml" />
+<meta property="og:type" content="{{ 'article' if (page and page.meta and page.meta.date) else 'website' }}" />
+<meta property="og:site_name" content="{{ config.site_name | e }}" />
+<meta property="og:title" content="{{ og_title | e }}" />
+<meta property="og:description" content="{{ og_description | e }}" />
+<meta property="og:url" content="{{ og_url | e }}" />
+<meta property="og:image" content="{{ og_image | e }}" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="{{ og_title | e }}" />
+<meta name="twitter:description" content="{{ og_description | e }}" />
+<meta name="twitter:image" content="{{ og_image | e }}" />
 {% endblock %}
+
