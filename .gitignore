@@ -18,5 +18,8 @@ Gemfile.lock
 # IntelliJ and Android Studio
 /.idea
 
+# internal drafts
+drafts/
+
 # custom project skills
 .agents/skills/
