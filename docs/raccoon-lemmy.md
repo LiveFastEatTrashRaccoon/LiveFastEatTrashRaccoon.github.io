@@ -1,5 +1,6 @@
 ---
 title: Raccoon for Lemmy
+description: An open-source Kotlin Multiplatform client for Lemmy — browse communities, discussions, and moderation tools across the Threadiverse.
 ---
 
 # Raccoon for Lemmy
@@ -10,9 +11,9 @@ A powerful, intuitive Android client for Lemmy — the federated Reddit alternat
     <img src="https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy/blob/master/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.webp?raw=true" alt="Raccoon for Lemmy logo" />
 </div>
 
-## Features
+## Key Features
 
-- **Pro Lemmy experience** Access key Lemmy features (included tools for admins and moderators) from
+- **Pro Lemmy experience**: Access key Lemmy features (including tools for admins and moderators) from
   your mobile device
 - **Material Design**: Clean, modern interface following design guidelines
 - **Multi-Account support**: Switch between different Lemmy instances seamlessly
@@ -39,13 +40,23 @@ Raccoon for Lemmy makes this powerful platform accessible with:
 
 ## Key Features
 
+- Browse subscribed, local, and federated feeds with flexible sorting options;
+- Swipe navigation between posts and customizable swipe actions on posts and comments;
+- Rich Markdown rendering, formatting tools, and inline media viewing (images, videos, links);
+- Multi-account management and anonymous/guest browsing across Lemmy instances;
+- Complete moderation and administration tools (reports, modlog, bans, pinning, locking, and 
+  community settings);
+- Deep UI customization (Material You dynamic colors, playful color themes, typography, card and  
+  compact layouts, read-post tracking);
+- Settings import / export.
+
 ## Getting Started
 
-1. **Find a Lemmy instance** Choose a Lemmy instance
+1. **Find a Lemmy instance**: Choose a Lemmy instance
 2. **Create your account**: Sign up on your chosen instance
-3. **Download** Get the app from your preferred source
-4. **Login** Use your credentials to access
-5. **Explore** Browse the communities and start engaging with the Fediverse!
+3. **Download**: Get the app from your preferred source
+4. **Login**: Use your credentials to access (or explore in guest mode)
+5. **Explore**: Browse communities and start engaging with the Fediverse!
 
 ## Contributing
 

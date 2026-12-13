@@ -1,21 +1,26 @@
 ---
 title: Raccoon for Friendica
+description: An open-source Kotlin Multiplatform client for Friendica, Mastodon, and Glitch-Soc on Android and Linux Desktop.
 ---
 
 # Raccoon for Friendica
 
-Your gateway to the Friendica social network — connecting people without corporate control.
+Your gateway to Friendica, Mastodon, and Glitch-Soc — connecting people across the Fediverse on Android and Linux Desktop without corporate control.
 
 <div align="center">
     <img src="https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/raw/b679628388ebad9299a06491334c27026d66b86c/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" alt="Raccoon for Friendica logo" />
 </div>
 
-## Features
+## Key Features
 
-- **Full Friendica experience**: Access all main Friendica features from your mobile device
-- **Material Design**: Clean, modern interface following design guidelines
-- **Multi-Account support**: Switch between different instances seamlessly
-- **Kotlin Multiplatform**: Built with modern Android development practices
+- **Full Friendica & Mastodon experience**: Access all main Friendica, Mastodon, and Glitch-Soc
+  features, including long-form posts, ActivityPub groups, and RSS feeds;
+- **Adaptive & Cross-Platform**: Clean Material Design interface adapted for phones, tablets,
+  foldables, and Linux Desktop (`.deb` releases);
+- **Multi-Account & Tour Mode**: Switch between different instances seamlessly or explore public
+  timelines without an account;
+- **Kotlin Multiplatform**: Built with modern Compose Multiplatform practices, privacy-first and
+  open source,
 
 ## The Friendica advantage
 
