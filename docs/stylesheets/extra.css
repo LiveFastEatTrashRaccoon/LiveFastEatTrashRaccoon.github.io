@@ -66,3 +66,94 @@
   --md-text-font: "Atkinson Hyperlegible";
   --md-code-font: "JetBrains Mono";
 }
+
+/* App landing pages */
+.app-hero-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+  margin: 0.75rem 0 1.4rem;
+}
+
+.app-hero-lead {
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: var(--md-default-fg-color--light);
+  margin: 0 0 1.25rem;
+}
+
+.app-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 0 0.75rem;
+}
+
+.app-cta-row p {
+  display: contents;
+}
+
+.app-cta-row .md-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  border-radius: 8px;
+  padding: 0.65rem 1.25rem;
+  font-weight: 700;
+}
+
+.app-cta-meta {
+  font-size: 0.85rem;
+  color: var(--md-default-fg-color--light);
+  text-align: center;
+  margin: 0.35rem 0 2rem;
+}
+
+.md-typeset .grid.cards.app-download-cards > ul > li,
+.md-typeset .grid.cards.home-app-cards > ul > li {
+  display: flex;
+  flex-direction: column;
+}
+
+.md-typeset .grid.cards.app-download-cards > ul > li > p:last-child,
+.md-typeset .grid.cards.home-app-cards > ul > li > p:last-child {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.md-typeset .grid.cards.app-download-cards > ul > li .md-button,
+.md-typeset .grid.cards.home-app-cards > ul > li .md-button {
+  width: 100%;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.md-typeset .grid.cards.home-app-cards > ul > li > p:nth-child(2) {
+  font-size: 1.05rem;
+  margin-top: 0.85rem;
+  margin-bottom: 0;
+}
+
+.home-app-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset .grid.cards.home-app-cards > ul > li:hover .home-app-cover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.md-typeset .grid.cards > ul > li {
+  border-radius: 12px;
+}
