@@ -1,0 +1,48 @@
+name: publish-post
+
+on:
+  workflow_run:
+    workflows: ["documentation"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  publish-if-deployed:
+    if: >
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check if commit came from a feat/post PR
+        id: check_pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          PR_HEAD_REF=$(gh api "repos/${GITHUB_REPOSITORY}/commits/${HEAD_SHA}/pulls" \
+            --jq '[.[] | select(.merged_at != null and (.head.ref | startswith("feat/post")))][0].head.ref // ""')
+          if [ -n "$PR_HEAD_REF" ]; then
+            echo "Matched merged PR branch: $PR_HEAD_REF"
+            echo "should_publish=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No merged PR from a feat/post* branch found for $HEAD_SHA; skipping."
+            echo "should_publish=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.check_pr.outputs.should_publish == 'true'
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+
+      - name: Publish latest RSS item
+        if: steps.check_pr.outputs.should_publish == 'true'
+        env:
+          FEDIVERSE_INSTANCE: ${{ secrets.FEDIVERSE_INSTANCE }}
+          FEDIVERSE_TOKEN: ${{ secrets.FEDIVERSE_TOKEN }}
+        run: |
+          python3 scripts/publish_rss.py --feed docs/blog/rss.xml --index 0
