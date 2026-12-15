@@ -3,7 +3,7 @@ title: Mission
 description: Procyon Project builds open-source Kotlin Multiplatform apps for the Fediverse — Raccoon for Lemmy and Raccoon for Mastodon & Friendica (also compatible with Glitch-Soc).
 ---
 
-# Building the Future of Social Communication
+# Open-Source Apps for the Fediverse
 
 Welcome to the **Procyon Project** — crafting fast, open-source **Kotlin Multiplatform** apps that
 make the **Fediverse** effortless for everyone. Whether you're here for community discussions or
