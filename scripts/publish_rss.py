@@ -9,7 +9,7 @@ import urllib.request
 import xml.etree.ElementTree as etree
 
 DEFAULT_MAX_LENGTH = 9999
-DEFAULT_HASHTAGS = "#kotlin #fediverse #procyonproject"
+DEFAULT_HASHTAGS = "#foss #kmp #fediverse"
 
 
 def parse_args() -> argparse.Namespace:
@@ -76,7 +76,7 @@ def build_status_text(
     link = link.strip()
     hashtags = normalize_whitespace(hashtags)
 
-    footer = "\n".join(part for part in (link, hashtags) if part)
+    footer = "\n\n".join(part for part in (link, hashtags) if part)
 
     if description:
         prefix = f"{title}\n\n" if title else ""
