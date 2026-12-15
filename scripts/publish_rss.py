@@ -8,7 +8,7 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as etree
 
-DEFAULT_MAX_LENGTH = 500
+DEFAULT_MAX_LENGTH = 9999
 DEFAULT_HASHTAGS = "#kotlin #fediverse #procyonproject"
 
 
