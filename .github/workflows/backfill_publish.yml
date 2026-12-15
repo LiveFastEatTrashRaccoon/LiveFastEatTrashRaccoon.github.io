@@ -1,0 +1,38 @@
+name: backfill-publish-post
+
+on:
+  workflow_dispatch:
+    inputs:
+      item_index:
+        description: "0-based index of the RSS item to publish (0 = most recent)"
+        required: true
+        default: 1
+        type: number
+      dry_run:
+        description: "Print the post without publishing it"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  publish-item:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Publish RSS item at index n
+        env:
+          FEDIVERSE_INSTANCE: ${{ secrets.FEDIVERSE_INSTANCE }}
+          FEDIVERSE_TOKEN: ${{ secrets.FEDIVERSE_TOKEN }}
+          ITEM_INDEX: ${{ inputs.item_index }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          ARGS=(--feed docs/blog/rss.xml --index "$ITEM_INDEX")
+          if [ "$DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          python3 scripts/publish_rss.py "${ARGS[@]}"
